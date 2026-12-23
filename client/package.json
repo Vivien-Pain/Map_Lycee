@@ -17,6 +17,7 @@
   "dependencies": {
     "anychart": "^8.13.0",
     "idb": "^8.0.0",
-    "leaflet": "^1.9.4"
+    "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^2.0.0"
   }
 }
